@@ -1,0 +1,1 @@
+Native ROM v0.8.0 and Android companion v0.7.0 source. See work-v09/output/BUILD_NATIVE.md and README. Bring the three original v0.7.0 ROM inputs into work-v09/downloads; commercial ROMs, user saves and toolchains are intentionally excluded. For Android open work-v09/android-project. Native test fixtures are temporary only and are not installed in release ROMs.
